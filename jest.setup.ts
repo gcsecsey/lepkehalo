@@ -24,7 +24,6 @@ jest.mock('expo-localization', () => ({
 }));
 jest.mock('react-native-vision-camera');
 jest.mock('@react-native-async-storage/async-storage');
-jest.mock('react-native-inappbrowser-reborn');
 jest.mock('expo-camera');
 jest.mock('expo-haptics', () => ({
   notificationAsync: jest.fn(),

@@ -47,7 +47,7 @@ describe('MolyApi Service', () => {
     });
 
     it('should include API key in request', async () => {
-      let capturedUrl: URL | null = null;
+      let capturedUrl = null as URL | null;
 
       server.use(
         http.get('https://moly.hu/api/book_by_isbn.json', ({ request }) => {
