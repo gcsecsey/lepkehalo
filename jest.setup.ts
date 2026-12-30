@@ -22,7 +22,6 @@ import './src/i18n';
 jest.mock('expo-localization', () => ({
   getLocales: () => [{ languageCode: 'hu', languageTag: 'hu-HU' }],
 }));
-jest.mock('react-native-vision-camera');
 jest.mock('@react-native-async-storage/async-storage');
 jest.mock('expo-camera');
 jest.mock('expo-haptics', () => ({

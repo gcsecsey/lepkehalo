@@ -15,9 +15,12 @@ jest.mock('react-native-gesture-handler', () => {
   const View = require('react-native').View;
   return {
     GestureHandlerRootView: View,
-    Swipeable: View,
   };
 });
+jest.mock('react-native-gesture-handler/ReanimatedSwipeable', () => ({
+  __esModule: true,
+  default: require('react-native').View,
+}));
 
 const mockNavigate = __mockNavigate;
 

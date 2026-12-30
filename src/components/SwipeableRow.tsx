@@ -1,6 +1,6 @@
 import React, { useRef } from 'react';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
-import { Swipeable } from 'react-native-gesture-handler';
+import Swipeable, { SwipeableMethods } from 'react-native-gesture-handler/ReanimatedSwipeable';
 import { useTranslation } from 'react-i18next';
 
 interface SwipeableRowProps {
@@ -10,7 +10,7 @@ interface SwipeableRowProps {
 
 export function SwipeableRow({ children, onDelete }: SwipeableRowProps) {
   const { t } = useTranslation();
-  const swipeableRef = useRef<Swipeable>(null);
+  const swipeableRef = useRef<SwipeableMethods>(null);
 
   const handleDelete = () => {
     swipeableRef.current?.close();
