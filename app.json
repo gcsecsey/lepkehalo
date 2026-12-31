@@ -36,7 +36,8 @@
       [
         "expo-camera",
         {
-          "cameraPermission": "A vonalkód beolvasásához szükség van a kamerára."
+          "cameraPermission": "A vonalkód beolvasásához szükség van a kamerára.",
+          "recordAudioAndroid": false
         }
       ],
       "expo-web-browser",
@@ -62,6 +63,12 @@
           "backgroundColor": "#007AFF"
         }
       ]
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "dbe52c9d-3478-49cc-8a69-c5a2c58aaa66"
+      }
+    },
+    "owner": "gcsecsey"
   }
 }
