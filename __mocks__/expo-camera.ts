@@ -30,7 +30,7 @@ interface CameraViewProps extends ViewProps {
   onBarcodeScanned?: (result: { type: string; data: string }) => void;
 }
 
-export const CameraView = React.forwardRef<View, CameraViewProps>(
+export const CameraView = React.forwardRef<React.ComponentRef<typeof View>, CameraViewProps>(
   ({ onBarcodeScanned, children, ...props }, ref) => {
     // Store the callback for testing
     React.useEffect(() => {

@@ -90,7 +90,7 @@ export function ScannerScreen({ onBarcodeScanned }: ScannerScreenProps) {
     <View testID="scanner-screen" style={styles.container}>
       <CameraView
         testID="camera-view"
-        style={StyleSheet.absoluteFillObject}
+        style={StyleSheet.absoluteFill}
         facing="back"
         enableTorch={flashEnabled}
         barcodeScannerSettings={{
@@ -180,7 +180,7 @@ const styles = StyleSheet.create({
     paddingHorizontal: 32,
   },
   overlay: {
-    ...StyleSheet.absoluteFillObject,
+    ...StyleSheet.absoluteFill,
   },
   darkArea: {
     flex: 1,
