@@ -14,7 +14,8 @@
       },
       "ios": {
         "simulator": true
-      }
+      },
+      "environment": "preview"
     },
     "production": {
       "android": {
@@ -22,7 +23,8 @@
       },
       "ios": {
         "resourceClass": "m-medium"
-      }
+      },
+      "environment": "production"
     }
   },
   "submit": {
@@ -31,11 +33,7 @@
         "serviceAccountKeyPath": "./google-services-key.json",
         "track": "internal"
       },
-      "ios": {
-        "appleId": "",
-        "ascAppId": "",
-        "appleTeamId": ""
-      }
+      "ios": {}
     }
   }
 }
